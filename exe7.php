@@ -11,15 +11,15 @@
       <h1 class="display-1">Exercício 7</h1>
       
          <div class="mb-3">
-            <label for="numero1" class="form-label">Digite o nome do livro</label>
+            <label for="livro" class="form-label">Digite o nome do livro</label>
             <input type="text" class="form-control" id="livro" name="livro">
          </div>
      
          <div class="mb-3">
             <select name="usuario" id="usuario" class="form-select">
                 <option selected> Selecione o tipo de usuário</option>
-                <option value="Masculino">Aluno</option>
-                <option value="Feminino">Professor</option>
+                <option value="Aluno">Aluno</option>
+                <option value="Professor">Professor</option>
             </select>
          </div>
 
@@ -36,32 +36,21 @@ if(isset($_GET["livro"]) && isset($_GET["usuario"])){
    $livro = $_GET["livro"];
    $usuario = $_GET["usuario"];
 
-   // switch ($usuario) {
-   //    case "Aluno":
-   //       echo "<p>Olá Aluno, você tem 3 dias para fazer a devolução do livro $livro, boa leitura! <p>";
-   //       break;
+   switch ($usuario) {
+      case "Aluno":
+         echo "<p>Olá Aluno, você tem 3 dias para fazer a devolução do livro $livro, boa leitura! <p>";
+         break;
 
-   //    case "Professor":
-   //       echo "<p>Olá Professor, você tem 10 dias para fazer a devolução do livro $livro, boa leitura! <p>";
-   //       break;
+      case "Professor":
+         echo "<p>Olá Professor, você tem 10 dias para fazer a devolução do livro $livro, boa leitura! <p>";
+         break;
       
-   //    default:
+      default:
          
-   //       break;
-   // }
-
-   if ($usuario == "Aluno"){
-      echo "<p>Olá Aluno, você tem 3 dias para fazer a devolução do livro $livro, boa leitura! <p>";
-   }elseif($usuario == "Professor"){
-      echo "<p>Olá Professor, você tem 3 dias para fazer a devolução do livro $livro, boa leitura! <p>";
+         break;
    }
 
-      
-
-
 }
-
-
 
 ?>
 

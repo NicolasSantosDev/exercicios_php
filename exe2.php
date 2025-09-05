@@ -11,8 +11,8 @@
       <h1 class="display-1">Exercício 2</h1>
       
          <div class="mb-3">
-            <label for="numero1" class="form-label">Digite um número</label>
-            <input type="number" class="form-control" id="numero1" name="numero1">
+            <label for="numero" class="form-label">Digite um número</label>
+            <input type="number" class="form-control" id="numero" name="numero">
          </div>
 
          <div class="mb-3">
@@ -24,9 +24,22 @@
 
 <?php
 
+if(isset($_GET['numero'])){
+   $num1 = $_GET['numero'];
+   
+   if($num1 % 10 == 0 && $num1 % 5 == 0 && $num1 % 2 == 0 && $num1 != 0 ) {
+       echo "<p>O valor é divisivel por 10, 5 e 2<p>";
 
+      } else if ($num1 % 2 == 0 && $num1 != 0) {
+       echo "<p>O valor é divisivel por 2<p>";
 
-
+      } else if ($num1 % 5 == 0 && $num1 != 0) {
+       echo "<p>O valor é divisivel por 5<p>";
+       
+      } else {
+       echo "<p>O valor não é divisivel ou  não pode ser dividido por nenhuma das opções<p>";
+      }
+}
 ?>
 
 
